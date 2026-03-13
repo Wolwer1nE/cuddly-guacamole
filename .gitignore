@@ -1,0 +1,6 @@
+.env
+.vscode
+
+*.ini
+bin/*.exe
+bin/**/*.exe
